@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="471.6pt" height="301.824pt" viewBox="0 0 471.6 301.824" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T01:35:05.716995</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 301.824 
+L 471.6 301.824 
+L 471.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 4.716 64.6092 
+L 80.172 64.6092 
+L 80.172 29.7108 
+L 4.716 29.7108 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 94.32 64.6092 
+L 179.208 64.6092 
+L 179.208 29.7108 
+L 94.32 29.7108 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 200.43 64.6092 
+L 308.898 64.6092 
+L 308.898 29.7108 
+L 200.43 29.7108 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 327.762 64.6092 
+L 398.502 64.6092 
+L 398.502 29.7108 
+L 327.762 29.7108 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 417.8376 64.6092 
+L 468.7704 64.6092 
+L 468.7704 29.7108 
+L 417.8376 29.7108 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 4.716 169.776 
+L 75.456 169.776 
+L 75.456 132.048 
+L 4.716 132.048 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 96.678 169.776 
+L 176.85 169.776 
+L 176.85 132.048 
+L 96.678 132.048 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #deedf4; stroke: #146288; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 199.251 142.4232 
+L 305.361 142.4232 
+L 305.361 107.5248 
+L 199.251 107.5248 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #deedf4; stroke: #146288; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 199.251 196.6572 
+L 305.361 196.6572 
+L 305.361 161.7588 
+L 199.251 161.7588 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #deedf4; stroke: #146288; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 325.1682 169.776 
+L 402.9822 169.776 
+L 402.9822 132.048 
+L 325.1682 132.048 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #deedf4; stroke: #146288; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 418.0734 169.776 
+L 469.4778 169.776 
+L 469.4778 132.048 
+L 418.0734 132.048 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 7.074 278.7156 
+L 87.246 278.7156 
+L 87.246 243.8172 
+L 7.074 243.8172 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #deedf4; stroke: #146288; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 108.468 278.7156 
+L 212.22 278.7156 
+L 212.22 243.8172 
+L 108.468 243.8172 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 233.442 278.7156 
+L 341.91 278.7156 
+L 341.91 243.8172 
+L 233.442 243.8172 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 363.132 278.7156 
+L 466.884 278.7156 
+L 466.884 243.8172 
+L 363.132 243.8172 
+z
+" clip-path="url(#pcd9fc954ec)" style="fill: #f0f3f5; stroke: #152e40; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 4.716 77.814 
+L 466.884 77.814 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 176.85 150.912 
+L 188.64 150.912 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 188.64 179.208 
+L 188.64 124.974 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 305.361 179.208 
+L 315.5004 179.208 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 305.361 124.974 
+L 315.5004 124.974 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 315.5004 179.208 
+L 315.5004 124.974 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 4.716 208.9188 
+L 466.884 208.9188 
+" clip-path="url(#pcd9fc954ec)" style="fill: none; stroke: #526570; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #152e40" x="3.3012" y="16.626516" transform="rotate(-0 3.3012 16.626516)">(a)  原始网络 S1</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(25.244 44.094019)">脑电输入</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(24.101813 54.962699)">32 × 750</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(115.264 44.094019)">卷积与池化</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(118.421813 54.962699)">64 × 375</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 80.520864 47.16 
+Q 87.246932 47.16 93.022671 47.16 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 89.422671 45.36 
+L 93.022671 47.16 
+L 89.422671 48.96 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(220.608 44.094019)">双头时序编码 × 2</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(236.321813 54.962699)">375 × 64</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 179.557728 47.16 
+Q 189.819334 47.16 199.130611 47.16 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 195.530611 45.36 
+L 199.130611 47.16 
+L 195.530611 48.96 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(345.932 44.094019)">时间平均</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(352.516375 54.962699)">64 维</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 309.24341 47.16 
+Q 318.328641 47.16 326.463543 47.16 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 322.863543 45.36 
+L 326.463543 47.16 
+L 322.863543 48.96 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(434.704 44.094019)">四类</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(434.704 54.962699)">得分</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 398.856045 47.16 
+Q 408.173041 47.16 416.539708 47.16 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 412.939708 45.36 
+L 416.539708 47.16 
+L 412.939708 48.96 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #152e40" x="3.3012" y="96.798516" transform="rotate(-0 3.3012 96.798516)">(b)  组合网络 S5 的新增计算</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(22.486 147.774718)">脑电输入</text>
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(21.31725 158.896158)">32 × 750</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(119.164 147.774718)">频域分解</text>
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(109.54725 158.896158)">32 × 3 × 750</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(223.819438 121.836718)">频带权重  3 个</text>
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(225.906 132.958158)">加权重建波形</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(211.513188 176.070718)">电极注意力  32 × 32</text>
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(222.541375 187.192158)">生成 32 个增益</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(342.0752 147.774718)">按电极相乘</text>
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(345.30645 158.896158)">32 × 750</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(430.5756 147.774718)">原网络</text>
+    <text style="font-size: 8.8px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(438.655787 158.896158)">S1</text>
+   </g>
+   <g id="patch_21">
+    <path d="M 75.805728 150.912 
+Q 86.067334 150.912 95.378611 150.912 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 91.778611 149.112 
+L 95.378611 150.912 
+L 91.778611 152.712 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 188.989728 179.208 
+Q 193.946253 179.208 197.952449 179.208 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 194.352449 177.408 
+L 197.952449 179.208 
+L 194.352449 181.008 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 188.989728 124.974 
+Q 193.946253 124.974 197.952449 124.974 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 194.352449 123.174 
+L 197.952449 124.974 
+L 194.352449 126.774 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 315.854445 150.912 
+Q 320.336235 150.912 323.867696 150.912 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 320.267696 149.112 
+L 323.867696 150.912 
+L 320.267696 152.712 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 403.332216 150.912 
+Q 410.52826 150.912 416.773976 150.912 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 413.173976 149.112 
+L 416.773976 150.912 
+L 413.173976 152.712 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #152e40" x="3.3012" y="228.374916" transform="rotate(-0 3.3012 228.374916)">(c)  由 S5 到 S7 的版本变化（箭头表示增加的训练设置）</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(27.984016 258.200419)">S5 频率与</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #146288" transform="translate(29.96 269.069099)">空间模块</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(132.568016 258.200419)">S6 训练时增加</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(130.244 269.069099)">增益扰动与噪声</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 87.595728 261.2664 
+Q 97.857334 261.2664 107.168611 261.2664 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 103.568611 259.4664 
+L 107.168611 261.2664 
+L 103.568611 263.0664 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(259.900016 258.200419)">S7 另设手别与</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(261.876 269.069099)">张握辅助分支</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 212.569728 261.2664 
+Q 222.831334 261.2664 232.142611 261.2664 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 228.542611 259.4664 
+L 232.142611 261.2664 
+L 228.542611 263.0664 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(389.208 258.200419)">测试时均输出</text>
+    <text style="font-size: 8.6px; font-family: 'Microsoft YaHei'; fill: #152e40" transform="translate(389.208 269.069099)">四个动作概率</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 342.259728 261.2664 
+Q 352.521334 261.2664 361.832611 261.2664 
+" style="fill: none; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 358.232611 259.4664 
+L 361.832611 261.2664 
+L 358.232611 263.0664 
+z
+" style="fill: #152e40; stroke: #152e40; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcd9fc954ec">
+   <rect x="0" y="0" width="471.6" height="301.824"/>
+  </clipPath>
+ </defs>
+</svg>

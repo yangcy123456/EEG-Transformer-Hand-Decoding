@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "seeds": [
+    17,
+    23,
+    29
+  ],
+  "self_collected": {
+    "main": 130,
+    "stress": 224,
+    "folds": 6,
+    "models": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S5G",
+      "S5N",
+      "S6",
+      "S7"
+    ],
+    "candidates": [
+      "S0",
+      "S1",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "epochs": 10,
+    "batch_max": 16
+  },
+  "public_mi": {
+    "dataset": "10.5281/zenodo.18970793",
+    "split": [
+      1240,
+      600,
+      680
+    ],
+    "models": [
+      "raw",
+      "full",
+      "fixed_freq",
+      "no_space",
+      "no_coord",
+      "shared",
+      "personal_spectrum",
+      "train_norm",
+      "precue",
+      "no_aug",
+      "gain",
+      "noise",
+      "no_eye",
+      "behavior"
+    ],
+    "epochs": [
+      16,
+      8
+    ],
+    "batch": 40
+  },
+  "audit": {
+    "max_abs_probability_error": 0.00001,
+    "bootstrap_draws": 5000,
+    "bootstrap_seed": 172329
+  }
+}

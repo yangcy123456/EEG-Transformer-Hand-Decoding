@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "请引用本项目的固定版本和所使用数据集的原始记录。"
+title: "基于 EEG-Transformer 的脑控机械臂：手部精细运动脑电识别"
+type: software
+authors:
+  - family-names: 杨
+    given-names: 晨奕
+    email: "2176975366@qq.com"
+version: "1.0.0"
+repository-code: "https://github.com/yangcy123456/EEG-Transformer-Hand-Decoding"
+url: "https://github.com/yangcy123456/EEG-Transformer-Hand-Decoding/tree/v1.0.0"

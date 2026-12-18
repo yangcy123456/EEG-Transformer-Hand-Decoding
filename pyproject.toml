@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-transformer-hand-decoding"
+version = "1.0.0"
+description = "Reproducible EEG hand movement decoding research"
+requires-python = ">=3.12,<3.14"
+readme = "README.md"
+authors = [{name="杨晨奕",email="2176975366@qq.com"}]
+dependencies = [
+ "numpy>=2.3,<3", "scipy>=1.16,<2", "scikit-learn>=1.7,<2", "pandas>=2.3,<4",
+ "torch>=2.8", "braindecode==1.8.1", "matplotlib>=3.10", "mne>=1.11", "h5py>=3.12", "pydantic>=2",
+ "docstring-inheritance>=2.2", "torchinfo>=1.8", "einops>=0.8"
+]
+
+[project.scripts]
+eeg-hand = "src.training.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["src*", "experiments*"]
+

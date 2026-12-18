@@ -1,0 +1,1 @@
+"""Illustrations using generated signals."""
